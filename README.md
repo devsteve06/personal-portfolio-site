@@ -1,16 +1,36 @@
-# React + Vite
+# DevSteve's Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the frontend for my personal portfolio website, built with React and Vite.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project is built with modern web technologies including:
 
-## React Compiler
+- **[React](https://react.dev/)**: A JavaScript library for building user interfaces.
+- **[Vite](https://vitejs.dev/)**: A next-generation frontend tooling that provides a faster and leaner development experience.
+- **[React Router](https://reactrouter.com/)**: For declarative routing in the application.
+- **[Framer Motion](https://www.framer.com/motion/)**: For animations and transitions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the ESLint configuration
+To get a local copy up and running, follow these simple steps.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+Make sure you have Node.js and npm (or yarn/pnpm/bun) installed.
+
+### Installation
+
+1. Clone the repo
+   ```sh
+   git clone https://github.com/your_username/devsteve-portfolio.git
+   ```
+2. Navigate to the `client` directory and install NPM packages
+   ```sh
+   cd client
+   npm install
+   ```
+3. Start the development server
+   ```sh
+   npm run dev
+   ```
